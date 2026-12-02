@@ -1,0 +1,8 @@
+Object,Source System,Record Count (Source),Owner,Extracted,Cleansed (duplicates / mandatory fields / units),Field Mapping Signed Off,Trial Load Done,Validation Query Result,Record Count (ERP),Reconciled With Business,Notes
+Customers,,,,,,,,,,,
+Vendors,,,,,,,,,,,
+Products,,,,,,,,,,,
+Bills of Materials,,,,,,,,,,,
+Opening Stock,,,,,,,,,,,
+Open Receivables,,,,,,,,,,,
+Open Payables,,,,,,,,,,,
